@@ -1,0 +1,9 @@
+v;120
+z;S7
+# Fahrzeit von letzter Station zu dieser Station; Name der Station; Aufenthalt; (ist Anfangs / Endpunkt)
+s;0;Einöd Südbahnhof;1;a
+s;2;Einöd Mauer;0;z
+s;2;Einöd Norddorf;0;z
+s;3;Einöd Nordbahnhof;2;b
+s;3;Schwirns;0;b
+s;4;Flughafen Einöd EXD;0;e

@@ -1,0 +1,1 @@
+Stationsname | Abfahrt Plan | Abfahrt Erwartet | Ankunft Plan | Ankunft Erwartet | Abfahrt Real | Ankunft Real | Buttons

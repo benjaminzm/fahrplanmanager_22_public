@@ -1,0 +1,9 @@
+v;140
+z;REX 8805
+# Fahrzeit von letzter Station zu dieser Station; Name der Station; Aufenthalt; (ist Anfangs / Endpunkt)
+s;0;Bahnhof 1;1;a
+s;5;Bahnhof 2;0;z
+s;3;Bahnhof 3;0;z
+s;7;Bahnhof 4;2;b
+s;4;Bahnhof 5;0;z
+s;4;Bahnhof 6;0;e

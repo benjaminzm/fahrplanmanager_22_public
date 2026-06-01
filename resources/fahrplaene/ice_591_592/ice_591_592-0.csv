@@ -1,0 +1,10 @@
+v;230
+z;ICE 591 "Hochland"
+# Fahrzeit von letzter Station zu dieser Station; Name der Station; Aufenthalt; (ist Anfangs / Endpunkt)
+s;0;Frankenburg/A.;2;a
+s;15;Mulm Hbf;2;b
+s;13;St. Wolfenau;2;b
+s;11;Gaststein;0;b
+s;12;Oberkalm-Lazern;2;b
+s;7;Königsstadt;0;b
+s;7;Oberhofen Hbf;0;e

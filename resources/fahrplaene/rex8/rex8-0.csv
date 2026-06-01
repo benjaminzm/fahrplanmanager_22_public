@@ -1,0 +1,9 @@
+v;130
+z;REX8/RE8
+# Fahrzeit von letzter Station zu dieser Station; Name der Station; Aufenthalt; (ist Anfangs / Endpunkt)
+s;0;Oberhofen Hbf;2;a
+s;4;Bad Bayerisch-Altenburg;0;b
+s;5;Königsstadt;1;b
+s;7;Oberkalm-Lazern;1;b
+s;8;Orth-Walddorf;0;b
+s;6;Gaststein;0;e
